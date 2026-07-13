@@ -1,0 +1,115 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="hurricane" d="M608 42.666667c53.312 0 104.533333 8.896 152.298667 25.258666a466.538667 466.538667 0 0 0-196.608 73.045334l-0.661334 0.426666C798.229333 166.826667 981.333333 366.037333 981.333333 608c0 53.312-8.896 104.533333-25.28 152.298667a466.56 466.56 0 0 0-73.514666-197.333334C857.173333 798.229333 657.962667 981.376 416 981.376c-53.312 0-104.533333-8.896-152.298667-25.28a466.538667 466.538667 0 0 0 196.608-73.045333l0.725334-0.469334C225.792 857.173333 42.666667 657.941333 42.666667 416c0-53.312 8.896-104.533333 25.258666-152.298667a466.56 466.56 0 0 0 73.493334 197.269334C166.826667 225.749333 366.058667 42.666667 608 42.666667zM512 352a160 160 0 1 0 0 320 160 160 0 0 0 0-320z"/>
+
+    <linearGradient id="right-fill" x1="1550" y1="170" x2="1260" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1796DF" stop-opacity="0.76"/>
+      <stop offset="0.34" stop-color="#29EAE0" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="right-accent" x1="1460" y1="270" x2="1720" y2="625" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1796DF" stop-opacity="0.98"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="middle-fill" x1="710" y1="330" x2="1040" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1796DF" stop-opacity="0.58"/>
+      <stop offset="0.62" stop-color="#29EAE0" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="small-fill" x1="-40" y1="40" x2="220" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1796DF" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottom-left-fill" x1="-160" y1="650" x2="340" y2="1070" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1796DF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="top-fill" x1="560" y1="-460" x2="260" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1796DF" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slash-a" x1="1650" y1="-120" x2="850" y2="1220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29EAE0" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#29EAE0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slash-b" x1="920" y1="-160" x2="260" y2="890" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29EAE0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#29EAE0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="right-vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1630 440) rotate(112) scale(550 430)">
+      <stop stop-color="white"/>
+      <stop offset="0.58" stop-color="white"/>
+      <stop offset="1" stop-color="black"/>
+    </radialGradient>
+    <radialGradient id="middle-vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 625) rotate(115) scale(410 330)">
+      <stop stop-color="white"/>
+      <stop offset="0.5" stop-color="white" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="black"/>
+    </radialGradient>
+
+    <clipPath id="frame">
+      <rect width="1920" height="1080"/>
+    </clipPath>
+    <clipPath id="right-window">
+      <path d="M1170 -90H1955V1190H870L1038 812L930 745L1068 420H1250C1222 143 1064 62 1064 62V-90H1170Z"/>
+    </clipPath>
+    <clipPath id="middle-window">
+      <path d="M154 72H1260V1048H154V72ZM642 256H1060V840H642V256Z"/>
+    </clipPath>
+    <clipPath id="bottom-left-window">
+      <path d="M-250 585H520V1130H-250V585ZM88 626C110 757 174 872 304 948H520V1130H-250V585H88V626Z"/>
+    </clipPath>
+    <clipPath id="upper-window">
+      <rect x="40" y="-42" width="865" height="602"/>
+    </clipPath>
+    <mask id="right-soft" maskUnits="userSpaceOnUse" x="850" y="-90" width="1105" height="1280">
+      <rect x="850" y="-90" width="1105" height="1280" fill="url(#right-vignette)"/>
+    </mask>
+    <mask id="middle-soft" maskUnits="userSpaceOnUse" x="154" y="72" width="1106" height="976">
+      <rect x="154" y="72" width="1106" height="976" fill="url(#middle-vignette)"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M976 -88L439 820L379 784L916 -124L976 -88Z" fill="url(#slash-b)" fill-opacity="0.7"/>
+    <path d="M814 -96L440 526L436 524L810 -98L814 -96Z" fill="url(#slash-b)" fill-opacity="0.8"/>
+    <path d="M838 -96L464 526L460 524L834 -98L838 -96Z" fill="url(#slash-b)" fill-opacity="0.52"/>
+    <path d="M1985 116L1350 1216L1288 1180L1923 80L1985 116Z" fill="url(#slash-a)" fill-opacity="0.8"/>
+    <path d="M1806 610L1212 1596L1208 1594L1802 608L1806 610Z" fill="url(#slash-a)" fill-opacity="0.42"/>
+    <path d="M1845 610L1251 1596L1247 1594L1841 608L1845 610Z" fill="url(#slash-a)" fill-opacity="0.34"/>
+    <path d="M1884 610L1290 1596L1286 1594L1880 608L1884 610Z" fill="url(#slash-a)" fill-opacity="0.28"/>
+
+    <g clip-path="url(#right-window)" mask="url(#right-soft)">
+      <g style="mix-blend-mode:hard-light">
+        <use href="#hurricane" fill="url(#right-fill)" fill-opacity="0.48" transform="translate(1658 420) rotate(-7) scale(0.92) translate(-512 -512)"/>
+      </g>
+      <g style="mix-blend-mode:plus-lighter">
+        <use href="#hurricane" fill="url(#right-accent)" fill-opacity="0.48" transform="translate(1658 420) rotate(-7) scale(0.61) translate(-512 -512)"/>
+      </g>
+      <use href="#hurricane" fill="none" stroke="#1796DF" stroke-opacity="0.42" stroke-width="13" transform="translate(1658 420) rotate(-7) scale(0.61) translate(-512 -512)"/>
+    </g>
+
+    <g clip-path="url(#middle-window)" mask="url(#middle-soft)">
+      <g style="mix-blend-mode:hard-light">
+        <use href="#hurricane" fill="url(#middle-fill)" fill-opacity="0.58" transform="translate(772 604) rotate(-10) scale(0.56) translate(-512 -512)"/>
+      </g>
+      <use href="#hurricane" fill="none" stroke="#1796DF" stroke-opacity="0.3" stroke-width="11" transform="translate(772 604) rotate(-10) scale(0.38) translate(-512 -512)"/>
+    </g>
+
+    <g clip-path="url(#bottom-left-window)">
+      <g style="mix-blend-mode:hard-light">
+        <use href="#hurricane" fill="url(#bottom-left-fill)" fill-opacity="0.54" transform="translate(112 958) rotate(-18) scale(0.78) translate(-512 -512)"/>
+      </g>
+    </g>
+
+    <g clip-path="url(#upper-window)">
+      <g style="mix-blend-mode:plus-lighter">
+        <use href="#hurricane" fill="url(#top-fill)" fill-opacity="0.4" transform="translate(548 -326) rotate(15) scale(0.78) translate(-512 -512)"/>
+      </g>
+    </g>
+
+    <use href="#hurricane" fill="url(#small-fill)" fill-opacity="0.38" transform="translate(92 218) rotate(-16) scale(0.2) translate(-512 -512)"/>
+    <use href="#hurricane" fill="none" stroke="#1796DF" stroke-opacity="0.32" stroke-width="12" transform="translate(92 218) rotate(-16) scale(0.2) translate(-512 -512)"/>
+  </g>
+</svg>

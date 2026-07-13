@@ -50,9 +50,17 @@
     visibility: hidden;
   }
   body {
-    @apply bg-white text-ink antialiased;
+    @apply text-ink antialiased;
     font-family: var(--font-sans);
     letter-spacing: -0.011em;
+    background-color: #f7fcfe;
+    background-image:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.82)),
+      url('/background-hurricane-v4-logo-colors-rich.svg');
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
   }
   ::selection {
     background: var(--color-flare);
