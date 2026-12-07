@@ -1,34 +1,26 @@
 {
-  "name": "origin",
-  "type": "module",
-  "version": "0.1.0",
+  "name": "origin-website",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "astro dev --host 0.0.0.0",
-    "build": "astro check && astro build",
-    "preview": "astro preview --host 0.0.0.0",
-    "preview:worker": "npm run build && wrangler dev",
+    "check": "node scripts/check.ts",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "preview:worker": "npm run build && wrangler dev --ip 127.0.0.1 --port 8787",
     "deploy": "npm run build && wrangler deploy",
-    "astro": "astro"
+    "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.4",
-    "@astrojs/react": "^4.4.0",
-    "@tailwindcss/vite": "^4.1.18",
-    "@types/react": "^19.2.15",
-    "@types/react-dom": "^19.2.3",
-    "@types/three": "^0.184.1",
-    "astro": "^5.16.5",
-    "framer-motion": "^12.40.0",
-    "gsap": "^3.13.0",
-    "lucide-react": "^0.560.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "tailwindcss": "^4.1.18",
-    "three": "^0.184.0",
-    "typescript": "^5.9.3"
+    "vue": "3.5.24"
   },
   "devDependencies": {
-    "wrangler": "^4.129.0"
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "6.0.1",
+    "typescript": "^6.0.3",
+    "vite": "7.2.2",
+    "vue-tsc": "^3.3.14",
+    "wrangler": "4.171.1"
   }
 }
